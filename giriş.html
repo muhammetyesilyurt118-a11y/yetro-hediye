@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Abdul Kadir ALP</title>
+
+<style>
+body{
+    background-color:palevioletred;
+    font-family:Cambria;
+    text-align:center;
+}
+
+/* Hediye kutusu */
+.gift{
+    width:200px;
+    height:200px;
+    background:red;
+    margin:200px auto;
+    position:relative;
+    cursor:pointer;
+    border-radius:10px;
+}
+
+/* Kurdele dikey */
+.gift::before{
+    content:"";
+    position:absolute;
+    width:40px;
+    height:200px;
+    background:gold;
+    left:80px;
+}
+
+/* Kurdele yatay */
+.gift::after{
+    content:"";
+    position:absolute;
+    width:200px;
+    height:40px;
+    background:gold;
+    top:80px;
+}
+
+/* Mesaj */
+#mesaj{
+    display:none;
+    font-size:35px;
+    color:white;
+}
+</style>
+
+<script>
+function ac(){
+    document.getElementById("kutu").style.display="none";
+    document.getElementById("mesaj").style.display="block";
+}
+</script>
+
+</head>
+
+<body>
+
+<div id="kutu" class="gift" onclick="ac()"></div>
+
+<div id="mesaj">
+<h1>I love you too ❤️❤️❤️</h1>
+<h2>Nice birlikte senelere</h2>
+</div>
+
+</body>
+</html>
